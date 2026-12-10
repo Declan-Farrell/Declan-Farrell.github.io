@@ -302,6 +302,7 @@ a.btn-outline:hover,
 
 /* Projects Grid Section */
 .projects-section {
+    display: block;
     padding: 5rem 10%;
     background-color: rgba(17, 36, 28, 0.35);
 }
