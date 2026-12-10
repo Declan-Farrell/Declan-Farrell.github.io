@@ -3,23 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Declan Farrell</title>
+    <title>Declan Farrell | VFX Artist</title>
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts for clean typography -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <!-- Navigation Bar -->
     <header class="navbar">
-        <div class="logo">Declan Farrell</div>
+        <div class="logo-group">
+            <div class="logo">Declan Farrell</div>
+            <span class="logo-subtitle">VFX Artist</span>
+        </div>
         <nav>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
+                <li><a href="#vfx">VFX</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#art">Art</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -45,111 +48,10 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <h2>Featured Projects</h2>
-
-        <!-- The scroll container wrapping the grid slots -->
-        <div class="projects-scroll-wrapper" id="projectScroller">
-
-            <!-- Project 4 (New Slot) -->
-            <div class="project-card">
-                <div class="video-container">
-                    <video autoplay loop muted playsinline>
-                        <source src="assets/medievalarenaclip.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Medieval Arena Roguelite (WIP)</h3>
-                    <p>My current project. A 3rd person roguelite game set in a medieval arena.</p>
-                    <div class="tags"><span>Single-player</span><span>Roguelite</span><span>Unity</span></div>
-                    <a href="https://figure4games.itch.io" target="_blank" rel="noopener noreferrer" class="project-site-link">
-                        Coming Soon &rarr;
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 1 -->
-            <div class="project-card">
-                <div class="video-container">
-                    <video autoplay loop muted playsinline>
-                        <source src="assets/bloodlineageclip.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Blood & Lineage</h3>
-                    <p>A procedurally generated dungeon-crawling roguelite RPG for 1-4 players. This game served as my capstone project in my final year of the Game Development program at Algonquin College.</p>
-                    <div class="tags"><span>Co-op</span><span>Roguelite</span><span>UE5</span></div>
-                    <a href="https://store.steampowered.com/app/4653740/Blood__Lineage/" target="_blank" rel="noopener noreferrer" class="project-site-link">
-                        Steam Page &rarr;
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-                <div class="video-container">
-                    <video autoplay loop muted playsinline>
-                        <source src="assets/uddermayhemclip1.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Udder Mayhem</h3>
-                    <p>A round-based survival game where you play as a farmer defending his cows from cowtipping teens. My first solo game project.</p>
-                    <div class="tags"><span>Single-player</span><span>FPS</span><span>Unity</span></div>
-                    <a href="https://figure4games.itch.io/uddermayhem" target="_blank" rel="noopener noreferrer" class="project-site-link">
-                        Itch.io Page &rarr;
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="video-container">
-                    <video autoplay loop muted playsinline>
-                        <source src="assets/applecatcherclip.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <div class="project-info">
-                    <h3>Apple Catcher</h3>
-                    <p>A game about catching falling apples with a basket. My most recent project.</p>
-                    <div class="tags"><span>Single-player</span><span>2.5D</span><span>Unity</span></div>
-                    <a href="https://figure4games.itch.io/apple-catcher" target="_blank" rel="noopener noreferrer" class="project-site-link">
-                        Itch.io Page &rarr;
-                    </a>
-                </div>
-            </div>
-
-
-        </div>
-    </section>
-
-    <!-- Horizontal Mouse-Wheel Scrolling Script -->
-    <script>
-        const scroller = document.getElementById('projectScroller');
-
-        scroller.addEventListener('wheel', (e) => {
-        // Check if the content is wide enough to actually scroll horizontally
-        if (scroller.scrollWidth > scroller.clientWidth) {
-        e.preventDefault(); // Prevents the main browser page from moving up/down
-
-        // Intercept vertical scroll delta and push it horizontally
-        scroller.scrollBy({
-        left: e.deltaY * 3.5, // The 1.5 multiplier makes the glide feel snappy
-        behavior: 'auto'      // Keeps mouse tracking real-time and instant
-        });
-        }
-        }, { passive: false }); // Explicitly allows preventDefault to fire smoothly
-    </script>
-
-    <!-- Art Showcase Section -->
-    <section id="art" class="art-section">
-        <h2>Art Portfolio</h2>
-        <p class="section-intro">A collection of my art projects.</p>
+    <!-- VFX Showcase Section -->
+    <section id="vfx" class="art-section">
+        <h2>VFX Portfolio</h2>
+        <p class="section-intro">A collection of my real-time VFX and shader work.</p>
 
         <div class="art-grid">
             <!-- Row 1: Image 1 -->
@@ -186,59 +88,4 @@
 
         <!-- ArtStation Link Slot -->
         <div class="artstation-container">
-            <a href="https://www.artstation.com/declan_farrell" target="_blank" rel="noopener noreferrer" class="btn-artstation">
-                View Full Portfolio on ArtStation &rarr;
-            </a>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <h2>Get In Touch</h2>
-        <p>I am always looking for new opportunities and collaborations.</p>
-        <a href="mailto:figure4gamedevelopment@gmail.com" class="btn-secondary">Email Me</a>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 Declan Farrell. All rights reserved.</p>
-    </footer>
-    <!-- Lightbox Pop-up Structure -->
-    <div id="lightbox" class="lightbox-modal">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-content" id="lightbox-img" src="" alt="">
-        <div id="lightbox-caption"></div>
-    </div>
-
-    <!-- Lightbox Controller Script -->
-    <script>
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightbox-img');
-        const lightboxCaption = document.getElementById('lightbox-caption');
-        const closeBtn = document.querySelector('.lightbox-close');
-
-        // Open Lightbox when an art card is clicked
-        document.querySelectorAll('.lightbox-trigger').forEach(card => {
-        card.addEventListener('click', () => {
-        const img = card.querySelector('img');
-        lightbox.style.display = 'flex';
-        lightboxImg.src = img.src;
-        lightboxCaption.textContent = img.alt;
-        });
-        });
-
-        // Close Lightbox clicking the 'X' button
-        closeBtn.addEventListener('click', () => {
-        lightbox.style.display = 'none';
-        });
-
-        // Close Lightbox clicking anywhere in the dark background
-        lightbox.addEventListener('click', (e) => {
-        if (e.target === lightbox) {
-        lightbox.style.display = 'none';
-        }
-        });
-    </script>
-
-</body>
-</html>
+            
